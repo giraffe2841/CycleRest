@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"Remove-Item -Path ''C:\\\\Users\\\\fox_kim\\\\Desktop\\\\CycleRest'' -Recurse -Force\")",
+      "Bash(npx create-expo-app@latest .)",
+      "Read(//c/Users/fox_kim/Desktop/**)",
+      "Bash(npx create-expo-app@latest CycleRest2)"
+    ]
+  }
+}
